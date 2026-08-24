@@ -1,0 +1,7 @@
+model\Inpatient.class
+service\BedManager.class
+model\PatientCategory.class
+com\hospital\hospitalsystem1\HospitalSystem1.class
+service\PatientManager.class
+gui\Menu.class
+model\Patient.class
